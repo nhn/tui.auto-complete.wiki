@@ -8,7 +8,7 @@ All of the required files should be loaded first.
 ...
 ```
 
-## Creating Auto Complete component with options
+## Creating Auto Complete with options
 #### You can set each options such as
 
 |Name|Description|
