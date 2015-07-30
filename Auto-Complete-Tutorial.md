@@ -1,5 +1,5 @@
-### Load require files
-
+## Load all required files
+All of the required files should be loaded first.
 ```html
 ...
 <script type="text/javascript" src="jquery1.8.3.js"></script>
@@ -8,31 +8,29 @@
 ...
 ```
 
-* Require files must be loaded first.
+## Creating Auto Complete component with options
+#### You can set each options such as
 
-### Create Auto Complete component with options
-
-* You can set each options such as
-
-   * resultListElement : Result list wrapper element
-   * searchBoxElement : Input element
-   * orgQueryElement : Hidden element for original query form user
-   * toggleBtnElement : Auto complete switch button element
-   * onoffTextElement : Auto complete state(on,off) display element
-   * toggleImg : Auto complete state(on, off) images
-   * viewCount : List item count for each collection
-   * subQuerySet : Key arrays (sub query keys' array)
-   * listConfig : Config for auto complete list by index of collection
-   * template : Mark up for each collection. (Default markup is defaults.)<br>
-This markup has to have "keywold-field" but title.
-   * actions : Action attribute for each collection
-   * staticParams : Set static options for each collection.
-   * useTitle : Whether use title or not.
-   * formElement : Form element that include search element
-   * cookieName : Cookie name for save state
-   * mouseOverClass : Class name for selected element
-   * searchUrl : Auto complete API
-   * searchApi : Auto complete API request config
+|Name|Description|
+| ---- | ---- |
+|resultListElement|Result list wrapper element|
+|searchBoxElement|Input element|
+|orgQueryElement|Hidden element for original query form user|
+|toggleBtnElement|Auto complete switch button element|
+|onoffTextElement|Auto complete state(on,off) display element|
+|toggleImg|Auto complete state(on, off) images|
+|viewCount|List item count for each collection|
+|subQuerySet|Key arrays (sub query keys' array)|
+|listConfig|Config for auto complete list by index of collection|
+|template|Mark up for each collection (Default markup is defaults)<br>This markup has to have "keywold-field" but title|
+|actions|Action attribute for each collection|
+|staticParams|Set static options for each collection|
+|useTitle|Whether use title or not|
+|formElement|Form element that include search element|
+|cookieName|Cookie name for save state|
+|mouseOverClass|Class name for selected element|
+|searchUrl|Auto complete API|
+|searchApi|Auto complete API request config|
 
 ```html
 <!-- Form tag -->
@@ -152,9 +150,11 @@ var Plane = {
 new ne.component.AutoComplete({"config" : Plane});
 ```
 
-### Sample
+<br>
+## Sample
 https://nhnent.github.io/fe.component-auto-complete/1.0.0/tutorial-sample1.html
 
-### Notices
+<br>
+## Notices
 * This component use jsonp.
 * Search for only form submit.
