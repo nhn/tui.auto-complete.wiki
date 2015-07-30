@@ -8,6 +8,7 @@ All of the required files should be loaded first.
 ...
 ```
 
+<br>
 ## Creating Auto Complete with options
 #### You can set each options such as
 
