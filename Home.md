@@ -7,7 +7,7 @@ Suggest queries or results as users type their query in the search box.
 
 ## Dependencies
 * [jQuery](https://github.com/jquery/jquery) ~1.8.3
-* [tui-code-snippet](https://github.com/nhnent/tui.code-snippet) ~1.0.2
+* [tui-code-snippet](https://github.com/nhnent/tui.code-snippet) ~1.0.4
 * [js-cookie](https://github.com/js-cookie/js-cookie) **~1.2.0** <br>
   *( If use 1.3.0 or more, You need to include the [JSON-js polyfill](https://github.com/douglascrockford/JSON-js) )*
 
