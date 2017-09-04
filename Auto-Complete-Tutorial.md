@@ -156,7 +156,7 @@ new ne.component.AutoComplete({"config" : Plane});
 <br>
 
 ## Sample
-https://nhnent.github.io/fe.component-auto-complete/1.0.0/tutorial-sample1.html
+https://nhnent.github.io/tui.component.auto-complete/latest/tutorial-sample1.html
 
 <br>
 
